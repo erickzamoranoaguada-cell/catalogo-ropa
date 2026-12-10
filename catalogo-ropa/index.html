@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eccbb8">
+<title>Catálogo de ropa · Demo</title>
+<meta name="claude:search" content="Demo de catálogo web de ropa estilo concept store: un perchero 3D con siete hoodies que se desliza con el dedo, la prenda del centro se adelanta y se balancea, y al tocarla se abre una ficha con talla y pedido por WhatsApp. Tonos cálidos arena y terracota, tipografía serif editorial, grilla de colores y foto de tienda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="logo">Tu Marca<span>CONCEPT STORE · LA PAZ</span></div>
+  <div class="nav-links"><a href="#colores">Colores</a><a href="#tienda">Tienda</a><a class="nav-cta" href="#" data-wa>Pedir por WhatsApp</a></div>
+</nav>
+<header class="hero" id="hero">
+  <div class="floor"></div>
+  <span class="demo">Demo · prendas de muestra</span>
+  <h2 class="bigword" id="bigword" aria-label="Suave como tu domingo"><span class="ln">suave como</span><span class="ln">tu <em>domingo.</em></span></h2>
+  <div class="rail-bar" id="railBar"></div>
+  <div class="dim" id="dim"></div>
+  <div class="stage" id="stage"></div>
+  <div class="tag" id="tag" data-k="h" aria-hidden="true"><span class="tx"></span><svg class="ic-h" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg class="ic-a" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+  <p class="hint" id="hint"><span class="h-d">Pasa el cursor para ver cada color</span><span class="h-m">← Desliza el perchero →</span></p>
+  <div class="hero-copy">
+    <div class="ctrl">
+      <button class="arrow" id="prev" aria-label="Anterior">←</button>
+      <span class="count" id="count">01 / 07</span>
+      <button class="arrow" id="next" aria-label="Siguiente">→</button>
+      <button class="open" id="openBtn">Elegir talla</button>
+    </div>
+  </div>
+</header>
+<div class="marquee" aria-hidden="true"><div>
+  <span>Envíos en La Paz</span><span>Pedidos por WhatsApp</span><span>Tallas S a XL</span><span>Algodón frisado</span>
+  <span>Envíos en La Paz</span><span>Pedidos por WhatsApp</span><span>Tallas S a XL</span><span>Algodón frisado</span>
+</div></div>
+<section class="colors" id="colores">
+  <div class="sec-head">
+    <h2 class="serif">Hoodie Essential<br><em>7 colores</em></h2>
+    <p>Corte holgado, algodón frisado por dentro. Mismo modelo en todos los colores.</p>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+<section class="store" id="tienda">
+  <img src="img/tienda.webp" alt="Perchero con hoodies en una tienda cálida con lámparas y plantas" id="storeImg">
+  <div>
+    <p class="cap">Nuestra tienda · foto de muestra</p>
+    <h2 class="serif">Ropa cómoda para el frío de La Paz.</h2>
+    <p>Elige tu color por aquí y te lo llevamos a tu casa, o pásate a probártelo.</p>
+  </div>
+</section>
+<section class="final">
+  <h2 class="serif">Pedidos por WhatsApp</h2>
+  <p>Te confirmamos talla y envío el mismo día.</p>
+  <a class="wa-btn" href="#" data-wa><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.2z"/></svg>Pedir por WhatsApp</a>
+</section>
+<footer class="foot"><span><b style="color:var(--ink)">Tu Marca</b> · Concept store · La Paz</span><span>Demo: nombre, precios y fotos de muestra</span></footer>
+<div class="mbar"><a class="wa-btn" href="#" data-wa>Pedir por WhatsApp</a></div>
+<div class="sheet-bg" id="sheetBg"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sName">
+  <button class="close" id="closeBtn" aria-label="Cerrar">✕</button>
+  <div class="ph"><img id="sImg" alt=""></div>
+  <div>
+    <p class="cap">Hoodie Essential</p>
+    <h3 id="sName">Navy</h3>
+    <p class="price" id="sPrice">Bs 220</p>
+    <p class="cap">Elige tu talla</p>
+    <div class="sizes" id="sizes"><button>S</button><button>M</button><button>L</button><button>XL</button></div>
+    <a class="wa-btn off" id="sWa" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
